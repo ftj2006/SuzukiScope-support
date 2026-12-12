@@ -2,6 +2,11 @@
 
 Versions are published to the Play internal track as `versionName (versionCode)`.
 
+## 1.6.76-alpha (141)
+- Report a problem and Privacy policy links in Settings
+- What's new and the update prompt load the latest notes again
+- New app icon
+
 ## 1.6.75-alpha (140)
 - Move your layouts, field settings and drives over from the old app
 
