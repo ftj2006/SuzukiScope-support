@@ -2,6 +2,10 @@
 
 Versions are published to the Play internal track as `versionName (versionCode)`.
 
+## 1.6.78-alpha (143)
+- Pick your car from a list, or type it in; the list starts with the Swift Sport (ZC33S), 2019 to 2026
+- The car you choose is saved with its name and sent with your reports
+
 ## 1.6.77-alpha (142)
 - Report a problem or suggest an idea from inside the app, with logs and screenshots
 - A small report button on each screen attaches a picture of it (can be turned off in Settings)
