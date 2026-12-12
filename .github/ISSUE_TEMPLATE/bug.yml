@@ -1,0 +1,32 @@
+name: Problem
+description: Something is wrong or doesn't work
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**This page is public.** Leave out your VIN and number plate, and blank the VIN in any log you attach."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what you saw instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown in the middle tab under Settings.
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version
+  - type: input
+    id: car
+    attributes:
+      label: Car model and year
+  - type: input
+    id: adapter
+    attributes:
+      label: Adapter
+      description: Make and model, and whether it uses Bluetooth or Wi-Fi.
