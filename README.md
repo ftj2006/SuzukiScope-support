@@ -5,7 +5,7 @@ phone and on Android Auto. It is an independent project, not affiliated with or 
 
 - [Release notes](CHANGELOG.md)
 - [Report a problem or suggest something](https://github.com/ftj2006/SuzukiScope-support/issues/new/choose)
-- [Privacy policy](https://ftj2006.github.io/suzukiscope-privacy/)
+- [Privacy policy](https://ftj2006.github.io/SuzukiScope-support/privacy/)
 
 **Issues are public.** Don't post your VIN, number plate or anything else that identifies you or your car. Connection
 logs can contain the VIN: check them and blank it out before attaching one.
