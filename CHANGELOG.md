@@ -2,6 +2,14 @@
 
 Versions are published to the Play internal track as `versionName (versionCode)`.
 
+## 1.6.79-alpha (144)
+- Ghost 👻 Edition
+- One fuel gauge: litres left worked out as you drive, with the kilometres they should last
+- Low fuel turns the gauge amber then red, with a chime
+- Tap the fuel gauge to type the litres or reset from the tank sensor, for the track or after a booster
+- The report button has its own space beside the tabs, and a sent report shows what went with it
+- Removed the alert sound test
+
 ## 1.6.78-alpha (143)
 - Pick your car from a list, or type it in; the list starts with the Swift Sport (ZC33S), 2019 to 2026
 - The car you choose is saved with its name and sent with your reports
