@@ -2,6 +2,14 @@
 
 Versions are published to the Play internal track as `versionName (versionCode)`.
 
+## 1.6.81-alpha (146)
+- Find modules (under Vehicle) lists what answers on a car, including ones the app doesn't know
+- The gearbox snapshot is offered on every car
+- Field search stays at the top as you scroll
+- More info buttons, and the record dot is explained
+- The fuel gauge no longer asks for an update rate or priority
+- Tidier fuel limit and vehicle details wording
+
 ## 1.6.80-alpha (145)
 - Set your own low-fuel levels in the fuel gauge's settings, and choose whether it chimes or speaks
 - The vehicle button shows just the car's name, so it fits beside the gauge tools
