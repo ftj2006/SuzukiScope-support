@@ -2,6 +2,11 @@
 
 Versions are published to the Play internal track as `versionName (versionCode)`.
 
+## 1.6.84-alpha (149)
+- Fault codes whose check simply hasn't run yet are no longer listed
+- One slow reply no longer ends the module search
+- If the search fails, the new car scan still reads every module that answered
+
 ## 1.6.83-alpha (148)
 - Fixed: finding modules could leave some Wi-Fi adapters stuck, so the new car scan read nothing
 - The VIN is also asked the standard ways, for newer cars
