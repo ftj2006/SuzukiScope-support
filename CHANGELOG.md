@@ -2,6 +2,11 @@
 
 Versions are published to the Play internal track as `versionName (versionCode)`.
 
+## 1.6.82-alpha (147)
+- Scan a new car: one button under Vehicle that collects what a new car has, engine off then running
+- Its two files can be shared together
+- It replaces the separate gearbox snapshot and Find modules buttons
+
 ## 1.6.81-alpha (146)
 - Find modules (under Vehicle) lists what answers on a car, including ones the app doesn't know
 - The gearbox snapshot is offered on every car
