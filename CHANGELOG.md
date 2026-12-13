@@ -2,6 +2,13 @@
 
 Versions are published to the Play internal track as `versionName (versionCode)`.
 
+## 1.6.83-alpha (148)
+- Fixed: finding modules could leave some Wi-Fi adapters stuck, so the new car scan read nothing
+- The VIN is also asked the standard ways, for newer cars
+- A car without a VIN can now be named
+- The new car scan reads standard part numbers, and offers a retry when nothing answers
+- Clearer scan instructions
+
 ## 1.6.82-alpha (147)
 - Scan a new car: one button under Vehicle that collects what a new car has, engine off then running
 - Its two files can be shared together
