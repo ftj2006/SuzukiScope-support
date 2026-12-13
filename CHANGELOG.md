@@ -2,6 +2,11 @@
 
 Versions are published to the Play internal track as `versionName (versionCode)`.
 
+## 1.6.80-alpha (145)
+- Set your own low-fuel levels in the fuel gauge's settings, and choose whether it chimes or speaks
+- The vehicle button shows just the car's name, so it fits beside the gauge tools
+- Field settings scroll clear of the phone's gesture bar
+
 ## 1.6.79-alpha (144)
 - Ghost 👻 Edition
 - One fuel gauge: litres left worked out as you drive, with the kilometres they should last
