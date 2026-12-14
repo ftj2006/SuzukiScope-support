@@ -2,6 +2,14 @@
 
 Versions are published to the Play internal track as `versionName (versionCode)`.
 
+## 1.6.87-alpha (152)
+- Safety and getting-started notice on first opening
+- Output tests now need Advanced tools turned on in Settings
+- Output tests can stay on while gauges and recording carry on, with a Stop bar on every screen
+- Cut up to three injectors at once (unconfirmed)
+- Output tests are logged with the reply and engine conditions, to share
+- Fixed a crash when reading or clearing codes during another task
+
 ## 1.6.86-alpha (151)
 - The app now checks that the engine really is a Suzuki's, so another make isn't mistaken for one
 - Output tests stay off until the engine is confirmed as a Suzuki
