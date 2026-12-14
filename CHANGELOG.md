@@ -2,6 +2,11 @@
 
 Versions are published to the Play internal track as `versionName (versionCode)`.
 
+## 1.6.85-alpha (150)
+- Newer cars whose engine doesn't give Suzuki's own data can now show the usual gauges from standard OBD readings (unconfirmed: not yet tried on a car)
+- On those cars, an automatic gearbox fills in gear and other missing readings, gauges the car can't supply are hidden, and Output tests are turned off
+- Scan a new car also saves the engine's standard readings
+
 ## 1.6.84-alpha (149)
 - Fault codes whose check simply hasn't run yet are no longer listed
 - One slow reply no longer ends the module search
