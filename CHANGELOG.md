@@ -2,6 +2,10 @@
 
 Versions are published to the Play internal track as `versionName (versionCode)`.
 
+## 1.6.86-alpha (151)
+- The app now checks that the engine really is a Suzuki's, so another make isn't mistaken for one
+- Output tests stay off until the engine is confirmed as a Suzuki
+
 ## 1.6.85-alpha (150)
 - Newer cars whose engine doesn't give Suzuki's own data can now show the usual gauges from standard OBD readings (unconfirmed: not yet tried on a car)
 - On those cars, an automatic gearbox fills in gear and other missing readings, gauges the car can't supply are hidden, and Output tests are turned off
