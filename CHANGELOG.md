@@ -2,6 +2,10 @@
 
 Versions are published to the Play internal track as `versionName (versionCode)`.
 
+## 1.6.88-alpha (153)
+- The app icon is centred on the home screen
+- Fewer brief gauge freezes on Wi-Fi adapters that sometimes answer slowly
+
 ## 1.6.87-alpha (152)
 - Safety and getting-started notice on first opening
 - Output tests now need Advanced tools turned on in Settings
