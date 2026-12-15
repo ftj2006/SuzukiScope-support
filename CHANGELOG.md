@@ -2,6 +2,11 @@
 
 Versions are published to the Play internal track as `versionName (versionCode)`.
 
+## 1.6.89-alpha (154)
+- Gauges show a dash instead of a wild number when the car has no such reading
+- Cars that give no VIN are recognised by their engine and keep the same tag on every phone
+- New car scans list each VIN request and its reply, and are saved under the car's tag
+
 ## 1.6.88-alpha (153)
 - The app icon is centred on the home screen
 - Fewer brief gauge freezes on Wi-Fi adapters that sometimes answer slowly
