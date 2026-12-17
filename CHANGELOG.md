@@ -2,6 +2,14 @@
 
 Versions are published to the Play internal track as `versionName (versionCode)`.
 
+## 1.7.1-alpha (156)
+- Each car gets its own icon and colour, which you can change in Car settings
+- Switch car from a drop-down list
+- One consistent look across pages, pop-ups, buttons and menus
+- New cars get their full suggested dashboard
+- Dashboard: a Log button that shows the time while logging, and a gauges or graphs switch
+- Report a problem: everything sent is in one list, and it is clearer what may be made public
+
 ## 1.7.0-alpha (155)
 - Each car keeps its own gauges, layouts, settings and files, and new cars are recognised by model
 - New layout: car button, four tabs and a settings gear (hold it to report a problem with a picture)
