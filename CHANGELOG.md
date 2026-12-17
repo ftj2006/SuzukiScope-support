@@ -2,6 +2,14 @@
 
 Versions are published to the Play internal track as `versionName (versionCode)`.
 
+## 1.7.0-alpha (155)
+- Each car keeps its own gauges, layouts, settings and files, and new cars are recognised by model
+- New layout: car button, four tabs and a settings gear (hold it to report a problem with a picture)
+- One Files page to share or send recordings, scans and logs, filtered by car
+- Connect button and adapter menu are now one button
+- Better default gauges for the Swift 1.4, Across and other Suzukis
+- Problem reports can include files
+
 ## 1.6.89-alpha (154)
 - Gauges show a dash instead of a wild number when the car has no such reading
 - Cars that give no VIN are recognised by their engine and keep the same tag on every phone
