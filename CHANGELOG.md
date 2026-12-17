@@ -2,6 +2,13 @@
 
 Versions are published to the Play internal track as `versionName (versionCode)`.
 
+## 1.7.3-alpha (158)
+- Logs and files is easier to find: near the top of Settings and at the top of Drives
+- Each group of files folds away and shows the first few, with Show more
+- Every file shows its type, and you can pick out one type, such as all logs
+- What the Log button saves is called a log everywhere
+- Test data reads more like a real car
+
 ## 1.7.2-alpha (157)
 - A lighter dashboard row: connect, Log, a gauges or graphs switch and full screen
 - Pick a layout from the gauges switch, which brings back full screen when you have several layouts
