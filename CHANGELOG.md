@@ -2,6 +2,11 @@
 
 Versions are published to the Play internal track as `versionName (versionCode)`.
 
+## 1.7.5-alpha (160)
+- Drives, fuel and the cold-engine colour now work on engines that send a shorter data table
+- 4-speed automatics show D when stopped in drive, not R
+- Readings we haven't confirmed start with a ❔; tick "I've checked this reading" in a field's settings to clear it on your car
+
 ## 1.7.4-alpha (159)
 - Log viewer: summary, graph, lanes and compare for saved logs
 - Graphs scale to their readings and only grow in steps
