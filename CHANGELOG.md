@@ -2,6 +2,14 @@
 
 Versions are published to the Play internal track as `versionName (versionCode)`.
 
+## 1.7.4-alpha (159)
+- Log viewer: summary, graph, lanes and compare for saved logs
+- Graphs scale to their readings and only grow in steps
+- Car definitions update without an app update
+- Offer to send a scan of an unknown car to help add it
+- Logs and files marks your current car and copes with long names
+- Dashboard chips wrap instead of being cut off
+
 ## 1.7.3-alpha (158)
 - Logs and files is easier to find: near the top of Settings and at the top of Drives
 - Each group of files folds away and shows the first few, with Show more
