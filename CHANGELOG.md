@@ -2,6 +2,13 @@
 
 Versions are published to the Play internal track as `versionName (versionCode)`.
 
+## 1.7.6-alpha (161)
+- Android Auto text row spreads evenly with dots between items; drops what won't fit; width adjustable in Settings
+- Log graphs follow phone rotation; Fields list switches lines on and off
+- Log rows say they open as a graph
+- Dialogs scroll on a phone turned sideways
+- Dial names keep eight letters beside the unconfirmed mark
+
 ## 1.7.5-alpha (160)
 - Drives, fuel and the cold-engine colour now work on engines that send a shorter data table
 - 4-speed automatics show D when stopped in drive, not R
