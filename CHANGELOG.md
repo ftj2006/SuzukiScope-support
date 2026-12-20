@@ -2,6 +2,12 @@
 
 Versions are published to the Play internal track as `versionName (versionCode)`.
 
+## 1.7.7-alpha (162)
+- Power check: each car compares with its own best full-throttle pulls
+- A blank Power reduction gauge now says why; tap it for details
+- Long-term power reduction shows a provisional value after 5 seconds
+- Restore from file puts a saved power reference back, e.g. on a new phone
+
 ## 1.7.6-alpha (161)
 - Android Auto text row spreads evenly with dots between items; drops what won't fit; width adjustable in Settings
 - Log graphs follow phone rotation; Fields list switches lines on and off
