@@ -2,6 +2,10 @@
 
 Versions are published to the Play internal track as `versionName (versionCode)`.
 
+## 1.7.8-alpha (163)
+- Log graph: the legend is now the field picker; tap a row to hide or show its line
+- Log graph: pinch zoom works again
+
 ## 1.7.7-alpha (162)
 - Power check: each car compares with its own best full-throttle pulls
 - A blank Power reduction gauge now says why; tap it for details
