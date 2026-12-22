@@ -2,6 +2,16 @@
 
 Versions are published to the Play internal track as `versionName (versionCode)`.
 
+## 1.7.9-alpha (164)
+- Readings and logs carry on with the screen off
+- Logs survive the app being closed; long logs send whole
+- Tabs have names; Add gauge puts common readings on the dashboard
+- First connection asks Bluetooth or Wi-Fi; clearer errors
+- Try with test data from the welcome screen
+- Automatics connected with the ignition off are recognised
+- Large text no longer overlaps in the dials
+- Damaged settings no longer stop the app opening
+
 ## 1.7.8-alpha (163)
 - Log graph: the legend is now the field picker; tap a row to hide or show its line
 - Log graph: pinch zoom works again
