@@ -2,6 +2,14 @@
 
 Versions are published to the Play internal track as `versionName (versionCode)`.
 
+## 1.7.10-alpha (165)
+- Warnings bar and list: see what and why, mute, also on Android Auto
+- Low fuel no longer repeats
+- Field settings reorganised
+- Long-term fuel trim alert; new water, speed and scale defaults
+- Wheel slip gauge; better field names, dead fields removed
+- Fixes repeated connection logs and freezes when sending reports
+
 ## 1.7.9-alpha (164)
 - Readings and logs carry on with the screen off
 - Logs survive the app being closed; long logs send whole
