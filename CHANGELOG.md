@@ -2,6 +2,10 @@
 
 Versions are published to the Play internal track as `versionName (versionCode)`.
 
+## 1.7.11-alpha (166)
+- Field settings save only what you change, so better defaults reach you
+- Car definitions now come with app updates, not a separate download
+
 ## 1.7.10-alpha (165)
 - Warnings bar and list: see what and why, mute, also on Android Auto
 - Low fuel no longer repeats
